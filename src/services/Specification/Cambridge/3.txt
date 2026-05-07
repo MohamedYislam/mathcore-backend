@@ -1,0 +1,60 @@
+Graphs, Function and Calculus
+
+- Extended curriculum -
+
+E2.9: Use function notation, e.g. f(x) = 3x – 5,
+f: x ⟼ 3x – 5, to describe simple functions.
+Find inverse functions f –1(x).
+Form composite functions as defined by
+gf(x) = g(f(x)).
+
+E2.10: Interpret and use graphs in practical situations
+including travel graphs and conversion graphs.
+Draw graphs from given data.
+Apply the idea of rate of change to simple
+kinematics involving distance–time and
+speed–time graphs, acceleration and
+deceleration.
+Calculate distance travelled as area under a
+speed–time graph.
+
+E2.11: Construct tables of values and draw graphs for
+functions of the form axn (and simple sums of
+these) and functions of the form ab^x + c.
+
+Solve associated equations approximately,
+including finding and interpreting roots by
+graphical methods.
+
+Draw and interpret graphs representing
+exponential growth and decay problems.
+Recognise, sketch and interpret graphs of
+functions.
+
+E2.12: Estimate gradients of curves by drawing
+tangents
+
+E2.13: Understand the idea of a derived function.
+Use the derivatives of functions of the form ax^n,
+and simple sums of not more than three of these.
+Apply differentiation to gradients and turning
+points (stationary points).
+Discriminate between maxima and minima by
+any method.
+
+E3.1: Demonstrate familiarity with Cartesian
+coordinates in two dimensions.
+
+E3.2: Find the gradient of a straight line.
+Calculate the gradient of a straight line from the
+coordinates of two points on it.
+
+E3.4: Interpret and obtain the equation of a straight
+line graph.
+
+E3.5: Determine the equation of a straight line parallel
+to a given line
+
+E3.6: Find the gradient of parallel and perpendicular
+lines.
+

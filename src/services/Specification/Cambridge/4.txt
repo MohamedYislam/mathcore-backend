@@ -1,0 +1,81 @@
+- Geometry and Measures - 
+
+E4.1: Use and interpret the geometrical terms: point,
+line, parallel, bearing, right angle, acute, obtuse
+and reflex angles, perpendicular, similarity and congruence.
+Use and interpret vocabulary of triangles,
+quadrilaterals, circles, polygons and simple solid
+figures including nets.
+
+E4.2: Measure and draw lines and angles.
+Construct a triangle given the three sides using a
+ruler and a pair of compasses only
+
+E4.3: Read and make scale drawings.
+
+E4.4: Calculate lengths of similar figures.
+Use the relationships between areas of similar
+triangles, with corresponding results for similar
+figures and extension to volumes and surface
+areas of similar solids.
+
+E4.5: Use the basic congruence criteria for triangles
+(SSS, ASA, SAS, RHS).
+
+E4.6: Recognise rotational and line symmetry
+(including order of rotational symmetry) in two
+dimensions.
+Recognise symmetry properties of the prism
+(including cylinder) and the pyramid (including
+cone).
+Use the following symmetry properties of circles:
+• equal chords are equidistant from the centre
+• the perpendicular bisector of a chord passes
+through the centre
+• tangents from an external point are equal in
+length.
+
+E4.7: Calculate unknown angles using the following
+geometrical properties:
+• angles at a point
+• angles at a point on a straight line and
+intersecting straight lines
+• angles formed within parallel lines
+• angle properties of triangles and
+quadrilaterals
+• angle properties of regular polygons
+• angle in a semicircle
+• angle between tangent and radius of a circle
+• angle properties of irregular polygons
+• angle at the centre of a circle is twice the
+angle at the circumference
+• angles in the same segment are equal
+• angles in opposite segments are
+supplementary; cyclic quadrilaterals
+• alternate segment theorem.
+
+
+- Mensuration -
+
+E5.1: Use current units of mass, length, area, volume
+and capacity in practical situations and express
+quantities in terms of larger or smaller units.
+
+E5.2: Carry out calculations involving the perimeter
+and area of a rectangle, triangle, parallelogram
+and trapezium and compound shapes derived
+from these.
+
+E5.3: Carry out calculations involving the
+circumference and area of a circle.
+Solve problems involving the arc length and
+sector area as fractions of the circumference and
+area of a circle.
+
+E5.4: Carry out calculations involving the surface area
+and volume of a cuboid, prism and cylinder.
+Carry out calculations involving the surface area
+and volume of a sphere, pyramid and cone.
+
+E5.5: Carry out calculations involving the areas and
+volumes of compound shapes.

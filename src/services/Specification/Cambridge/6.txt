@@ -1,0 +1,54 @@
+- Probability and Statistics -
+
+E8.1: Calculate the probability of a single event as
+either a fraction, decimal or percentage.
+
+E8.2: Understand and use the probability scale from 0
+to 1.
+
+E8.3: Understand that the probability of an event
+occurring = 1 – the probability of the event not occurring.
+
+E8.4: Understand relative frequency as an estimate of
+probability.
+Expected frequency of occurrences.
+
+E8.5: Calculate the probability of simple combined
+events, using possibility diagrams, tree diagrams
+and Venn diagrams.
+
+E8.6: Calculate conditional probability using Venn
+diagrams, tree diagrams and tables.
+
+E9.1: Collect, classify and tabulate statistical data.
+
+E9.2: Read, interpret and draw inferences from tables
+and statistical diagrams.
+Compare sets of data using tables, graphs and
+statistical measures.
+Appreciate restrictions on drawing conclusions
+from given data.
+
+E9.3: Construct and interpret bar charts, pie charts,
+pictograms, stem-and-leaf diagrams, simple
+frequency distributions, histograms with equal
+and unequal intervals and scatter diagrams.
+
+E9.4: Calculate the mean, median, mode and range
+for individual and discrete data and distinguish
+between the purposes for which they are used.
+
+E9.5: Calculate an estimate of the mean for grouped
+and continuous data.
+Identify the modal class from a grouped
+frequency distribution.
+
+E9.6: Construct and use cumulative frequency diagrams.
+Estimate and interpret the median, percentiles,
+quartiles and interquartile range.
+Construct and interpret box-and-whisker plots.
+
+E9.7: Understand what is meant by positive, negative
+and zero correlation with reference to a scatter diagram.
+
+E9.8: Draw, interpret and use lines of best fit by eye.

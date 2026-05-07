@@ -1,0 +1,44 @@
+- Pythagoras, Trigonometry and Vector -
+
+E6.1: Interpret and use three-figure bearings.
+
+E6.2: Apply Pythagoras’ theorem and the sine, cosine
+and tangent ratios for acute angles to the
+calculation of a side or of an angle of a rightangled triangle.
+Solve trigonometric problems in two dimensions
+involving angles of elevation and depression.
+Know that the perpendicular distance from a
+point to a line is the shortest distance to the line.
+
+E6.3: Recognise, sketch and interpret graphs of simple
+trigonometric functions.
+Graph and know the properties of trigonometric
+functions.
+Solve simple trigonometric equations for values
+between 0° and 360°. 
+
+E6.4: Solve problems using the sine and cosine rules
+for any triangle and the formula
+area of triangle = (1/2)*ab*sin C.
+
+E6.5: Solve simple trigonometrical problems in three
+dimensions including angle between a line and a
+plane.
+
+E7.1: Describe a translation by using a vector
+represented by e.g. (x, y), AB^ , a_bold.
+Add and subtract vectors.
+Multiply a vector by a scalar.
+
+E7.2 Reflect simple plane figures.
+Rotate simple plane figures through multiples of 90°.
+Construct given translations and enlargements
+of simple plane figures.
+Recognise and describe reflections, rotations,
+translations and enlargements.
+
+E7.3 Calculate the magnitude of a vector (x, y) as √(x^2 + y^2 ) , 
+Represent vectors by directed line segments.
+Use the sum and difference of two vectors to
+express given vectors in terms of two coplanar vectors.
+Use position vectors.

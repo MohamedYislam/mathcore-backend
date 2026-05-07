@@ -1,0 +1,73 @@
+
+E2 Algebra
+
+- Extended curriculum -
+
+E2.1: Use letters to express generalised numbers and
+express basic arithmetic processes algebraically.
+Substitute numbers for words and letters in complicated formulae.
+Construct and rearrange complicated formulae and equations.
+e.g. rearrange formulae where the subject appears twice.
+
+E2.2: Manipulate directed numbers.
+Use brackets and extract common factors.
+e.g. expand 3x(2x – 4y)
+e.g. factorise 9x^2 + 15xy
+
+Expand products of algebraic expressions
+e.g. expand (x + 4)(x – 7) 
+Includes products of more than two brackets, e.g. (x + 4)(x – 7)(2x + 1)
+
+Factorise where possible expressions of the form:
+ax + bx + kay + kby
+(a^2)(x^2) - (b^2)(y^2)
+a^2 + 2ab + b^2
+ax^2 + bx + c
+
+E2.3 Manipulate algebraic fractions.
+e.g (x/3) + (x-4)/2,  2x/3 - 3(x-5)/2, 3a/4 * 9a/10, 
+3a/4 ÷ 9a/10, 1/(x-2) + 2/(x-3)
+
+Factorise and simplify rational expressions
+e.g. (x^2 -2x) / (x^2 - 5x + 6)
+
+E2.4: Use and interpret positive, negative and zero indices.
+Use and interpret fractional indices. Use the rules of indices.
+
+e.g solve 32^x = 2
+e.g. simplify 3x^-4 * (2/3)x^(1/2), (2/5)x^(1/2) ÷ 2x^-2,
+[(2x^5)/3]^3
+
+E2.5: Derive and solve linear equations in one
+unknown.
+Derive and solve simultaneous linear equations
+in two unknowns.
+Derive and solve simultaneous equations,
+involving one linear and one quadratic.
+Derive and solve quadratic equations by
+factorisation, completing the square and by use
+of the formula.
+Derive and solve linear inequalities.
+
+Notes/Examples:
+Including representing and interpreting
+inequalities on a number line.
+Interpretation of results may be required
+
+E2.6: Represent inequalities graphically and use
+this representation to solve simple linear
+programming problems.
+
+E2.7: Continue a given number sequence.
+Recognise patterns in sequences including the
+term to term rule and relationships between
+different sequences.
+Find and use the nth term of sequences.
+
+Notes: Linear, quadratic, cubic and exponential
+sequences and simple combinations of these.
+Subscript notation may be used.
+
+E2.8 Express direct and inverse proportion in algebraic
+terms and use this form of expression to find
+unknown quantities.

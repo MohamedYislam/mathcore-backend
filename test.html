@@ -1,0 +1,130 @@
+How can i use vscode to display my html:
+
+<?xml version='1.0' encoding='UTF-8'?>
+<queryresult success='true' error='false' xml:space='preserve' numpods='5' datatypes='City' timedout='' timedoutpods=''
+	timing='1.488' parsetiming='0.255' parsetimedout='false' recalculate=''
+	id='MSP272924435ibfa9cg9ie7000066hei935eh7g5gef' host='https://www6b3.wolframalpha.com' server='3'
+	related='https://www6b3.wolframalpha.com/api/v1/relatedQueries.jsp?id=MSPa273024435ibfa9cg9ie700002c4hgd9dif6i78fi3629183885576317489'
+	version='2.6' inputstring='antipodal point to london'>
+	<pod title='Input interpretation' scanner='Identity' id='Input' position='100' error='false' numsubpods='1'>
+		<subpod title=''>
+			<plaintext>antipode | London, Greater London</plaintext>
+		</subpod>
+		<expressiontypes count='1'>
+			<expressiontype name='Default' />
+		</expressiontypes>
+	</pod>
+	<pod title='Result' scanner='Data' id='Result' position='200' error='false' numsubpods='1' primary='true'>
+		<subpod title=''>
+			<microsources>
+				<microsource>CityData</microsource>
+			</microsources>
+			<plaintext>51° 30&apos;S, 179° 53&apos;E</plaintext>
+		</subpod>
+		<expressiontypes count='1'>
+			<expressiontype name='Default' />
+		</expressiontypes>
+		<states count='1'>
+			<state name='Show decimal' input='Result__Show decimal' />
+		</states>
+	</pod>
+	<pod title='Map' scanner='LatitudeLongitude' id='Map' position='300' error='false' numsubpods='1'>
+		<subpod title=''>
+			<plaintext></plaintext>
+		</subpod>
+		<expressiontypes count='1'>
+			<expressiontype name='Default' />
+		</expressiontypes>
+		<infos count='1'>
+			<info>
+				<link
+					url='http://maps.google.com?ie=UTF8&amp;z=5&amp;t=k&amp;ll=-51.5%2C179.883&amp;q=51.5%20S%2C%20179.883%20E'
+					text='Satellite image' />
+			</info>
+		</infos>
+	</pod>
+	<pod title='Local depth' scanner='LatitudeLongitude' id='CartographicElevation' position='400' error='false'
+		numsubpods='1'>
+		<subpod title=''>
+			<microsources>
+				<microsource>ElevationData</microsource>
+			</microsources>
+			<plaintext>16699 feet</plaintext>
+		</subpod>
+		<expressiontypes count='1'>
+			<expressiontype name='Default' />
+		</expressiontypes>
+		<states count='2'>
+			<state name='Show metric' input='CartographicElevation__Show metric' />
+			<state name='Show topography' input='CartographicElevation__Show topography' />
+		</states>
+	</pod>
+	<pod title='Local map' scanner='LatitudeLongitude' id='CartographicMap' position='500' error='false' numsubpods='1'>
+		<subpod title=''>
+			<microsources>
+				<microsource>OpenStreetMap</microsource>
+			</microsources>
+			<plaintext></plaintext>
+		</subpod>
+		<expressiontypes count='1'>
+			<expressiontype name='Default' />
+		</expressiontypes>
+		<states count='3'>
+			<statelist count='13' value='4 miles across' delimiters=''>
+				<state name='4 miles across' input='CartographicMap__4 miles across' />
+				<state name='8 miles across' input='CartographicMap__8 miles across' />
+				<state name='20 miles across' input='CartographicMap__20 miles across' />
+				<state name='30 miles across' input='CartographicMap__30 miles across' />
+				<state name='70 miles across' input='CartographicMap__70 miles across' />
+				<state name='130 miles across' input='CartographicMap__130 miles across' />
+				<state name='260 miles across' input='CartographicMap__260 miles across' />
+				<state name='530 miles across' input='CartographicMap__530 miles across' />
+				<state name='1100 miles across' input='CartographicMap__1100 miles across' />
+				<state name='2100 miles across' input='CartographicMap__2100 miles across' />
+				<state name='4000 miles across' input='CartographicMap__4000 miles across' />
+				<state name='6500 miles across' input='CartographicMap__6500 miles across' />
+				<state name='13000 miles across' input='CartographicMap__13000 miles across' />
+			</statelist>
+			<state name='Metric' input='CartographicMap__Metric' />
+			<state name='Smaller display' input='CartographicMap__Smaller display' />
+		</states>
+		<infos count='1'>
+			<info>
+				<link
+					url='http://maps.google.com?ie=UTF8&amp;z=16&amp;t=k&amp;ll=-51.5%2C179.883&amp;q=51.5%20S%2C%20179.883%20E'
+					text='Satellite image' />
+			</info>
+		</infos>
+	</pod>
+	<assumptions count='1'>
+		<assumption type='SubCategory' word='london' template='Assuming ${desc1}. Use ${desc2} instead' count='7'>
+			<value name='{London, GreaterLondon, UnitedKingdom}' desc='London (United Kingdom)'
+				input='*DPClash.CityE.london-_**London.GreaterLondon.UnitedKingdom--' />
+			<value name='{London, Ontario, Canada}' desc='London (Canada)'
+				input='*DPClash.CityE.london-_**London.Ontario.Canada--' />
+			<value name='{London, Ohio, UnitedStates}' desc='London (Ohio, USA)'
+				input='*DPClash.CityE.london-_**London.Ohio.UnitedStates--' />
+			<value name='{London, Kentucky, UnitedStates}' desc='London (Kentucky, USA)'
+				input='*DPClash.CityE.london-_**London.Kentucky.UnitedStates--' />
+			<value name='{London, California, UnitedStates}' desc='London (California, USA)'
+				input='*DPClash.CityE.london-_**London.California.UnitedStates--' />
+			<value name='{London, Arkansas, UnitedStates}' desc='London (Arkansas, USA)'
+				input='*DPClash.CityE.london-_**London.Arkansas.UnitedStates--' />
+			<value name='{London, Kiritimati, Kiribati}' desc='London (Kiribati)'
+				input='*DPClash.CityE.london-_**London.Kiritimati.Kiribati--' />
+		</assumption>
+	</assumptions>
+	<userinfoused count='1'>
+		<userinfo name='Country' />
+	</userinfoused>
+	<sources count='3'>
+		<source url='https://www6b3.wolframalpha.com/sources/CityDataSourceInformationNotes.html' text='City data' />
+		<source url='https://www6b3.wolframalpha.com/sources/ElevationDataSourceInformationNotes.html'
+			text='Elevation data' />
+		<source url='https://www6b3.wolframalpha.com/sources/OpenStreetMapSourceInformationNotes.html'
+			text='Open street map' />
+	</sources>
+</queryresult>
+
+
+Whats the fastest way, can i open a tab on google browser, I just want ot se how the code looks , o rbeter yet is there a setting to display it using postman?
